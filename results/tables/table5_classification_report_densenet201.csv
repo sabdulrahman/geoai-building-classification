@@ -1,0 +1,10 @@
+Class,Precision,Recall,F1-Score
+Commercial,0.642,0.544,0.588
+High,0.804,0.818,0.811
+Hospital,0.811,0.766,0.786
+Industrial,0.768,0.815,0.79
+Multi,0.654,0.62,0.632
+Schools,0.646,0.625,0.63
+Single,0.659,0.908,0.763
+macro avg,0.712,0.728,0.714
+accuracy,,,0.701

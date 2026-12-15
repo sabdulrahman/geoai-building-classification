@@ -1,0 +1,9 @@
+label,train,val,test,Total
+Commercial,1279,160,160,1599
+High,796,100,99,995
+Hospital,666,83,84,833
+Industrial,795,99,99,993
+Multi,1029,128,129,1286
+Schools,904,113,113,1130
+Single,615,77,76,768
+Total,6084,760,760,7604

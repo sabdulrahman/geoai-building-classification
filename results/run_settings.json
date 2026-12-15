@@ -1,0 +1,131 @@
+{
+  "notebook": "revision_experiments_v5_full.ipynb (executed copy: revision_experiments_v5_full_EXECUTED.ipynb)",
+  "data": {
+    "root": "BuildingDataset (all collection rounds)",
+    "dedup": "MD5; drop images in 'Removed' folders and images filed under two classes",
+    "images": 7604
+  },
+  "split": {
+    "group": "state + 0.05 degree lat/lon cell (geo_group_id)",
+    "method": "StratifiedGroupKFold, 10 folds; best of 30 shuffles x all fold pairs (seeds 42-71) by within-class state diversity",
+    "split_seed": 42,
+    "train": 6084,
+    "val": 760,
+    "test": 760
+  },
+  "training": {
+    "framework": "PyTorch + timm",
+    "img_size": 224,
+    "epochs_max": 25,
+    "early_stopping_patience": 6,
+    "effective_batch": 32,
+    "physical_batch": 8,
+    "precision": "fp32",
+    "optimizer": "AdamW, weight decay 0.05, 1-epoch warm-up + cosine",
+    "peak_lr": {
+      "densenet201": 0.0001,
+      "swin_tiny": 0.0001,
+      "vit_base_in21k": 5e-05,
+      "dinov3_head": 0.001
+    },
+    "layerwise_lr_decay": {
+      "vit_base_in21k": 0.75,
+      "swin_tiny": 0.85
+    },
+    "head": "Dense 768 + ReLU, Dropout 0.5",
+    "loss": "class-weighted cross-entropy with soft targets",
+    "recipes": {
+      "base": {
+        "label_smoothing": 0.0,
+        "mixup": 0.0,
+        "cutmix": 0.0
+      },
+      "all": {
+        "label_smoothing": 0.1,
+        "mixup": 0.2,
+        "cutmix": 1.0
+      }
+    },
+    "selected_recipe": "all (best mean validation accuracy)"
+  },
+  "models": {
+    "densenet201": {
+      "weights": "densenet201.tv_in1k",
+      "seeds": [
+        0,
+        1,
+        2
+      ]
+    },
+    "vit_base_in21k": {
+      "weights": "vit_base_patch16_224.augreg_in21k",
+      "seeds": [
+        0,
+        1,
+        2
+      ]
+    },
+    "swin_tiny": {
+      "weights": "swin_tiny_patch4_window7_224.ms_in22k_ft_in1k",
+      "seeds": [
+        0,
+        1,
+        2
+      ]
+    },
+    "dinov3_vitl_sat_frozen": {
+      "weights": "facebook/dinov3-vitl16-pretrain-sat493m",
+      "seeds": [
+        0
+      ],
+      "note": "frozen backbone, head only"
+    }
+  },
+  "segmentation_pipeline": {
+    "original_segmenter_runs (Table 11; Table 12 row 1)": {
+      "model": "RefineNet (ResNet-34), Inria-pretrained (original notebook weights)",
+      "input": "512x512",
+      "threshold": 0.4,
+      "configs": {
+        "seg": "threshold + connected components; no TTA; no opening; no watershed",
+        "seg_tta": "TTA (identity + horizontal flip + vertical flip, averaged); no opening; no watershed",
+        "seg_tta_ws": "TTA + morphological opening (3x3, 2 iterations) + marker-controlled watershed on the distance transform"
+      },
+      "area_filter_px": [
+        500,
+        100000
+      ],
+      "classifier_input": "bounding box of the segment at/nearest the image centre + 20 px padding, no background dimming; no building found -> whole tile"
+    },
+    "trained_segmenter_runs (Table 12 rows 2-4)": {
+      "models": [
+        "unet",
+        "deeplabv3plus",
+        "refinenet"
+      ],
+      "encoder": "resnet50 (ImageNet)",
+      "input": 512,
+      "epochs": 40,
+      "batch": 2,
+      "threshold": 0.5,
+      "reference_masks": "OpenStreetMap footprints rasterised at zoom 18 (not manually verified)",
+      "config": "seg_tta_ws = TTA + opening (disk radius 3) + distance-transform watershed (min peak distance 15 px, scaled) + area filter 500-100,000 px scaled to image size",
+      "classifier_input": "segment at/nearest the image centre, 30% context margin, background outside the dilated footprint dimmed to 35%; no building found -> whole tile"
+    },
+    "iou_evaluation": "445 test tiles with placeable OSM footprints; raw thresholded probability map, with and without TTA",
+    "downstream_accuracy_test_images": 760
+  },
+  "evaluation": {
+    "mcnemar": "exact, per seed with Holm correction; seed ensemble = mean of predicted probabilities over seeds",
+    "regional_macro_f1": "macro over classes present in that region's test set (zero_division=0)",
+    "gradcam": "Swin-T seed 0, final stage",
+    "osm_zoom_calibration": "zoom 18 (highest agreement IoU with original RefineNet on 150 training tiles)"
+  },
+  "software": {
+    "python_env": "conda env 'building'",
+    "torch": "2.14.1+cu126",
+    "timm": "1.0.30",
+    "gpu": "NVIDIA GeForce GTX 1650 Ti (4 GB)",
+    "full_requirements": "requirements_building_env.txt (pip freeze)"
+  }
+}

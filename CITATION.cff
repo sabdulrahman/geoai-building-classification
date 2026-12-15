@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this code, split or predictions, please cite the paper below."
+title: "GeoAI for Cities: Building Class Identification via Neural Network-Based Analysis of Satellite Imagery (code and data)"
+type: software
+license: MIT
+repository-code: "https://github.com/sabdulrahman/geoai-building-classification"
+authors:
+  - family-names: Uddin
+    given-names: Mohammed Sohaib
+  - family-names: Ambati
+    given-names: Madhu Goutham Reddy
+  - family-names: Shaikh
+    given-names: Abdul Rahman
+  - family-names: Hughes
+    given-names: M. Courtney
+  - family-names: Vaezi
+    given-names: Mahdi
+preferred-citation:
+  type: unpublished
+  title: "GeoAI for Cities: Building Class Identification via Neural Network-Based Analysis of Satellite Imagery"
+  notes: "Manuscript under review, ASCE Journal of Urban Planning and Development"
+  year: 2026
+  authors:
+    - family-names: Uddin
+      given-names: Mohammed Sohaib
+    - family-names: Ambati
+      given-names: Madhu Goutham Reddy
+    - family-names: Shaikh
+      given-names: Abdul Rahman
+    - family-names: Hughes
+      given-names: M. Courtney
+    - family-names: Vaezi
+      given-names: Mahdi

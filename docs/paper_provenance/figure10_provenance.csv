@@ -1,0 +1,8 @@
+panel,label_shown,matched_file,match_correlation,class_label,revised_split
+1,Commercial,33.903113_-118.394727_CO_CA_68.tif,0.82,Commercial,train
+2,High-Rise,39.954058_-75.171942_PA_HB_190.tif,0.87,High-Rise,train
+3,Hospital,47.491601_111.260968_MT__855.tif,0.64,Hospital,train
+4,Industrial,45.269084_-123.018050_IN_OR_270.tif,0.66,Industrial,train
+5,Multi-unit,362__34.072863_-118.347776_MU_CA_362.tif,0.75,Multi-unit Residential,train
+6,School,32.272983_95.278057_SC_TX_266.tif,0.74,School,test
+7,Single-unit (predicted Multi),no confident match (best 0.43),,,

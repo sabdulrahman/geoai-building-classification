@@ -1,0 +1,269 @@
+eval_split,eval_file,eval_label,train_file,train_label,hamming
+val,33.781883_-84.433388_IN_GA_69.tif,Industrial,35.381721_-94.430197__IN_667.tif,Industrial,3
+val,41.771693_-89.754666_IN_IL_162.tif,Industrial,37.749650_-97.465390_IN_KS_231.tif,Industrial,3
+val,41.771693_-89.754666_IN_IL_162.tif,Industrial,32.824870_-97.034774__IN_768.tif,Industrial,3
+val,41.771693_-89.754666_IN_IL_162.tif,Industrial,32.825740_-97.033418__IN_767.tif,Industrial,3
+val,41.771693_-89.754666_IN_IL_162.tif,Industrial,32.874926_-106.082740_IN_NM_172.tif,Industrial,3
+val,41.771693_-89.754666_IN_IL_162.tif,Industrial,34.654389_-106.803505_IN_NM_182.tif,Industrial,3
+val,41.771693_-89.754666_IN_IL_162.tif,Industrial,41.228271_-96.005930_IN_NE_168.tif,Industrial,3
+test,35.082547_-106.652823_NM_HB_667.tif,High-Rise,43.074326_-77.660817__IN_738.tif,Industrial,2
+test,39.283781_-76.615158_MD_HB_703.tif,High-Rise,33.478968_-112.074282_AZ_HB_682.tif,High-Rise,3
+test,39.283781_-76.615158_MD_HB_703.tif,High-Rise,38.911356_-77.037384_D.C_HB_918.tif,High-Rise,3
+test,39.283781_-76.615158_MD_HB_703.tif,High-Rise,38.912348_-77.045406_D.C_HB_914.tif,High-Rise,3
+test,39.283781_-76.615158_MD_HB_703.tif,High-Rise,39.302036_-76.617605_MD_HB_713.tif,High-Rise,3
+test,39.283781_-76.615158_MD_HB_703.tif,High-Rise,40.710997_-73.989299_NY_HB_527.tif,High-Rise,3
+test,39.283781_-76.615158_MD_HB_703.tif,High-Rise,41.102330_-73.417408_CT_HB_463.tif,High-Rise,3
+test,39.283781_-76.615158_MD_HB_703.tif,High-Rise,41.767648_-72.676137_CT_HB_437.tif,High-Rise,3
+test,39.283781_-76.615158_MD_HB_703.tif,High-Rise,33.822322_-84.457246_IN_GA_5.tif,Industrial,3
+test,39.283781_-76.615158_MD_HB_703.tif,High-Rise,35.048173_-106.620478__IN_786.tif,Industrial,3
+test,39.283781_-76.615158_MD_HB_703.tif,High-Rise,36.076321_-79.799104__IN_432.tif,Industrial,3
+test,39.283781_-76.615158_MD_HB_703.tif,High-Rise,38.896540_-94.377153__IN_477.tif,Industrial,3
+test,39.283781_-76.615158_MD_HB_703.tif,High-Rise,25.784320_-80.203766_FL_SU_884.tif,Single-unit Residential,3
+test,39.283781_-76.615158_MD_HB_703.tif,High-Rise,41.945539_-87.660179_IL_SU_962.tif,Single-unit Residential,3
+test,39.283781_-76.615158_MD_HB_703.tif,High-Rise,38.901659_-77.012976_D.C_HB_835.tif,High-Rise,3
+test,39.283781_-76.615158_MD_HB_703.tif,High-Rise,38.906148_-77.043821_D.C_HB_895.tif,High-Rise,3
+test,39.283781_-76.615158_MD_HB_703.tif,High-Rise,38.910944_-77.041004_D.C_HB_889.tif,High-Rise,3
+test,39.283781_-76.615158_MD_HB_703.tif,High-Rise,38.912049_-77.045189_D.C_HB_915.tif,High-Rise,3
+test,39.283781_-76.615158_MD_HB_703.tif,High-Rise,38.921232_-77.032126_D.C_HB_924.tif,High-Rise,3
+test,39.283781_-76.615158_MD_HB_703.tif,High-Rise,43.039865_-87.905786_WI_HB_370.tif,High-Rise,3
+test,39.283781_-76.615158_MD_HB_703.tif,High-Rise,33.410203_-111.882512__IN_804.tif,Industrial,3
+test,39.283781_-76.615158_MD_HB_703.tif,High-Rise,35.054456_-106.616841__IN_785.tif,Industrial,3
+test,39.283781_-76.615158_MD_HB_703.tif,High-Rise,35.832829_-80.847582__IN_419.tif,Industrial,3
+test,39.283781_-76.615158_MD_HB_703.tif,High-Rise,42.981722_-85.669196__IN_875.tif,Industrial,3
+test,39.283781_-76.615158_MD_HB_703.tif,High-Rise,39.215457_-77.287622_SU_MD_229.tif,Single-unit Residential,3
+val,34.721780_-106.785876_IN_NM_185.tif,Industrial,36.038371_-80.325656__IN_421.tif,Industrial,3
+test,35.335555_-94.431735__IN_609.tif,Industrial,38.549948_-90.486094__IN_493.tif,Industrial,3
+test,35.335555_-94.431735__IN_609.tif,Industrial,35.430362_-79.128111_IN_NC_398.tif,Industrial,3
+test,35.335555_-94.431735__IN_609.tif,Industrial,42.985099_-76.851509_SU_NY_398.tif,Single-unit Residential,3
+test,36.245484_-94.128999__IN_668.tif,Industrial,35.032025_-106.658154__IN_783.tif,Industrial,2
+test,36.245484_-94.128999__IN_668.tif,Industrial,43.074326_-77.660817__IN_738.tif,Industrial,3
+test,36.245484_-94.128999__IN_668.tif,Industrial,41.885646_-87.625052_IL_HB_793.tif,High-Rise,3
+test,36.245484_-94.128999__IN_668.tif,Industrial,35.114860_-80.947954_IN_NC_394.tif,Industrial,3
+test,36.245484_-94.128999__IN_668.tif,Industrial,35.430362_-79.128111_IN_NC_398.tif,Industrial,3
+test,36.245484_-94.128999__IN_668.tif,Industrial,42.294166_-83.746741__IN_876.tif,Industrial,3
+test,36.245484_-94.128999__IN_668.tif,Industrial,33.928299_-118.420828_SU_CA_102.tif,Single-unit Residential,3
+test,36.245484_-94.128999__IN_668.tif,Industrial,42.985099_-76.851509_SU_NY_398.tif,Single-unit Residential,3
+test,39.350004_-91.234923__IN_481.tif,Industrial,29.227326_-81.051949_IN_FL_120.tif,Industrial,3
+test,39.350004_-91.234923__IN_481.tif,Industrial,35.169721_-80.876833__IN_445.tif,Industrial,2
+test,39.350004_-91.234923__IN_481.tif,Industrial,19.637432_-155.038859_HI_SU_804.tif,Single-unit Residential,2
+test,39.350004_-91.234923__IN_481.tif,Industrial,25.881628_-80.191835_FL_SU_890.tif,Single-unit Residential,1
+test,39.350004_-91.234923__IN_481.tif,Industrial,25.876013_-80.177749_FL_SU_912.tif,Single-unit Residential,1
+test,41.964132_-87.708058_IN_IL_217.tif,Industrial,33.478968_-112.074282_AZ_HB_682.tif,High-Rise,0
+test,41.964132_-87.708058_IN_IL_217.tif,Industrial,38.911356_-77.037384_D.C_HB_918.tif,High-Rise,0
+test,41.964132_-87.708058_IN_IL_217.tif,Industrial,38.912348_-77.045406_D.C_HB_914.tif,High-Rise,0
+test,41.964132_-87.708058_IN_IL_217.tif,Industrial,39.000606_-77.008230_MD_HB_725.tif,High-Rise,3
+test,41.964132_-87.708058_IN_IL_217.tif,Industrial,39.302036_-76.617605_MD_HB_713.tif,High-Rise,2
+test,41.964132_-87.708058_IN_IL_217.tif,Industrial,40.710997_-73.989299_NY_HB_527.tif,High-Rise,0
+test,41.964132_-87.708058_IN_IL_217.tif,Industrial,41.102330_-73.417408_CT_HB_463.tif,High-Rise,0
+test,41.964132_-87.708058_IN_IL_217.tif,Industrial,41.767648_-72.676137_CT_HB_437.tif,High-Rise,0
+test,41.964132_-87.708058_IN_IL_217.tif,Industrial,29.211979_-81.071425_IN_FL_118.tif,Industrial,1
+test,41.964132_-87.708058_IN_IL_217.tif,Industrial,33.437239_-112.066880__IN_792.tif,Industrial,1
+test,41.964132_-87.708058_IN_IL_217.tif,Industrial,33.822322_-84.457246_IN_GA_5.tif,Industrial,0
+test,41.964132_-87.708058_IN_IL_217.tif,Industrial,35.048173_-106.620478__IN_786.tif,Industrial,0
+test,41.964132_-87.708058_IN_IL_217.tif,Industrial,35.812490_-90.632584__IN_633.tif,Industrial,2
+test,41.964132_-87.708058_IN_IL_217.tif,Industrial,36.076321_-79.799104__IN_432.tif,Industrial,0
+test,41.964132_-87.708058_IN_IL_217.tif,Industrial,36.370800_-94.191552__IN_627.tif,Industrial,1
+test,41.964132_-87.708058_IN_IL_217.tif,Industrial,38.896540_-94.377153__IN_477.tif,Industrial,0
+test,41.964132_-87.708058_IN_IL_217.tif,Industrial,25.784320_-80.203766_FL_SU_884.tif,Single-unit Residential,0
+test,41.964132_-87.708058_IN_IL_217.tif,Industrial,41.943749_-87.655517_IL_SU_964.tif,Single-unit Residential,1
+test,41.964132_-87.708058_IN_IL_217.tif,Industrial,41.945539_-87.660179_IL_SU_962.tif,Single-unit Residential,0
+test,41.964132_-87.708058_IN_IL_217.tif,Industrial,33.448697_-112.077348_AZ_HB_675.tif,High-Rise,3
+test,41.964132_-87.708058_IN_IL_217.tif,Industrial,38.895502_-77.015715_D.C_HB_846.tif,High-Rise,1
+test,41.964132_-87.708058_IN_IL_217.tif,Industrial,38.901659_-77.012976_D.C_HB_835.tif,High-Rise,0
+test,41.964132_-87.708058_IN_IL_217.tif,Industrial,38.906148_-77.043821_D.C_HB_895.tif,High-Rise,0
+test,41.964132_-87.708058_IN_IL_217.tif,Industrial,38.910269_-77.038986_D.C_HB_888.tif,High-Rise,1
+test,41.964132_-87.708058_IN_IL_217.tif,Industrial,38.910944_-77.041004_D.C_HB_889.tif,High-Rise,0
+test,41.964132_-87.708058_IN_IL_217.tif,Industrial,38.912049_-77.045189_D.C_HB_915.tif,High-Rise,0
+test,41.964132_-87.708058_IN_IL_217.tif,Industrial,38.916826_-77.030167_D.C_HB_934.tif,High-Rise,1
+test,41.964132_-87.708058_IN_IL_217.tif,Industrial,38.919404_-77.030851_D.C_HB_925.tif,High-Rise,3
+test,41.964132_-87.708058_IN_IL_217.tif,Industrial,38.921232_-77.032126_D.C_HB_924.tif,High-Rise,0
+test,41.964132_-87.708058_IN_IL_217.tif,Industrial,40.711044_-73.988471_NY_HB_528.tif,High-Rise,1
+test,41.964132_-87.708058_IN_IL_217.tif,Industrial,40.712880_-73.978323_NY_HB_532.tif,High-Rise,1
+test,41.964132_-87.708058_IN_IL_217.tif,Industrial,42.277661_-83.748374_MI_HB_741.tif,High-Rise,1
+test,41.964132_-87.708058_IN_IL_217.tif,Industrial,43.039865_-87.905786_WI_HB_370.tif,High-Rise,2
+test,41.964132_-87.708058_IN_IL_217.tif,Industrial,43.045817_-76.148379_NY_HB_515.tif,High-Rise,1
+test,41.964132_-87.708058_IN_IL_217.tif,Industrial,33.410203_-111.882512__IN_804.tif,Industrial,0
+test,41.964132_-87.708058_IN_IL_217.tif,Industrial,35.054456_-106.616841__IN_785.tif,Industrial,0
+test,41.964132_-87.708058_IN_IL_217.tif,Industrial,36.161108_-94.140981__IN_656.tif,Industrial,2
+test,41.964132_-87.708058_IN_IL_217.tif,Industrial,38.964942_-92.317077__IN_541.tif,Industrial,1
+test,41.964132_-87.708058_IN_IL_217.tif,Industrial,38.991644_-117.470911_IN_NV_189.tif,Industrial,1
+test,41.964132_-87.708058_IN_IL_217.tif,Industrial,39.118186_-97.698051_IN_KS_225.tif,Industrial,1
+test,41.964132_-87.708058_IN_IL_217.tif,Industrial,40.738327_-73.930594__IN_748.tif,Industrial,2
+test,41.964132_-87.708058_IN_IL_217.tif,Industrial,41.942343_-87.654548_IN_IL_149.tif,Industrial,1
+test,41.964132_-87.708058_IN_IL_217.tif,Industrial,43.916854_-88.042619__IN_585.tif,Industrial,3
+test,41.964132_-87.708058_IN_IL_217.tif,Industrial,33.929590_-118.420865_SU_CA_98.tif,Single-unit Residential,2
+test,41.964132_-87.708058_IN_IL_217.tif,Industrial,38.921541_-77.010521_D.C._SU_870.tif,Single-unit Residential,3
+test,41.964132_-87.708058_IN_IL_217.tif,Industrial,39.215457_-77.287622_SU_MD_229.tif,Single-unit Residential,0
+test,41.964132_-87.708058_IN_IL_217.tif,Industrial,43.888431_-69.981852_SU_ME_268.tif,Single-unit Residential,2
+val,42.590201_-87.841028__IN_883.tif,Industrial,33.478968_-112.074282_AZ_HB_682.tif,High-Rise,0
+val,42.590201_-87.841028__IN_883.tif,Industrial,38.911356_-77.037384_D.C_HB_918.tif,High-Rise,0
+val,42.590201_-87.841028__IN_883.tif,Industrial,38.912348_-77.045406_D.C_HB_914.tif,High-Rise,0
+val,42.590201_-87.841028__IN_883.tif,Industrial,39.000606_-77.008230_MD_HB_725.tif,High-Rise,3
+val,42.590201_-87.841028__IN_883.tif,Industrial,39.302036_-76.617605_MD_HB_713.tif,High-Rise,2
+val,42.590201_-87.841028__IN_883.tif,Industrial,40.710997_-73.989299_NY_HB_527.tif,High-Rise,0
+val,42.590201_-87.841028__IN_883.tif,Industrial,41.102330_-73.417408_CT_HB_463.tif,High-Rise,0
+val,42.590201_-87.841028__IN_883.tif,Industrial,41.767648_-72.676137_CT_HB_437.tif,High-Rise,0
+val,42.590201_-87.841028__IN_883.tif,Industrial,29.211979_-81.071425_IN_FL_118.tif,Industrial,1
+val,42.590201_-87.841028__IN_883.tif,Industrial,33.437239_-112.066880__IN_792.tif,Industrial,1
+val,42.590201_-87.841028__IN_883.tif,Industrial,33.822322_-84.457246_IN_GA_5.tif,Industrial,0
+val,42.590201_-87.841028__IN_883.tif,Industrial,35.048173_-106.620478__IN_786.tif,Industrial,0
+val,42.590201_-87.841028__IN_883.tif,Industrial,35.812490_-90.632584__IN_633.tif,Industrial,2
+val,42.590201_-87.841028__IN_883.tif,Industrial,36.076321_-79.799104__IN_432.tif,Industrial,0
+val,42.590201_-87.841028__IN_883.tif,Industrial,36.370800_-94.191552__IN_627.tif,Industrial,1
+val,42.590201_-87.841028__IN_883.tif,Industrial,38.896540_-94.377153__IN_477.tif,Industrial,0
+val,42.590201_-87.841028__IN_883.tif,Industrial,25.784320_-80.203766_FL_SU_884.tif,Single-unit Residential,0
+val,42.590201_-87.841028__IN_883.tif,Industrial,41.943749_-87.655517_IL_SU_964.tif,Single-unit Residential,1
+val,42.590201_-87.841028__IN_883.tif,Industrial,41.945539_-87.660179_IL_SU_962.tif,Single-unit Residential,0
+val,42.590201_-87.841028__IN_883.tif,Industrial,33.448697_-112.077348_AZ_HB_675.tif,High-Rise,3
+val,42.590201_-87.841028__IN_883.tif,Industrial,38.895502_-77.015715_D.C_HB_846.tif,High-Rise,1
+val,42.590201_-87.841028__IN_883.tif,Industrial,38.901659_-77.012976_D.C_HB_835.tif,High-Rise,0
+val,42.590201_-87.841028__IN_883.tif,Industrial,38.906148_-77.043821_D.C_HB_895.tif,High-Rise,0
+val,42.590201_-87.841028__IN_883.tif,Industrial,38.910269_-77.038986_D.C_HB_888.tif,High-Rise,1
+val,42.590201_-87.841028__IN_883.tif,Industrial,38.910944_-77.041004_D.C_HB_889.tif,High-Rise,0
+val,42.590201_-87.841028__IN_883.tif,Industrial,38.912049_-77.045189_D.C_HB_915.tif,High-Rise,0
+val,42.590201_-87.841028__IN_883.tif,Industrial,38.916826_-77.030167_D.C_HB_934.tif,High-Rise,1
+val,42.590201_-87.841028__IN_883.tif,Industrial,38.919404_-77.030851_D.C_HB_925.tif,High-Rise,3
+val,42.590201_-87.841028__IN_883.tif,Industrial,38.921232_-77.032126_D.C_HB_924.tif,High-Rise,0
+val,42.590201_-87.841028__IN_883.tif,Industrial,40.711044_-73.988471_NY_HB_528.tif,High-Rise,1
+val,42.590201_-87.841028__IN_883.tif,Industrial,40.712880_-73.978323_NY_HB_532.tif,High-Rise,1
+val,42.590201_-87.841028__IN_883.tif,Industrial,42.277661_-83.748374_MI_HB_741.tif,High-Rise,1
+val,42.590201_-87.841028__IN_883.tif,Industrial,43.039865_-87.905786_WI_HB_370.tif,High-Rise,2
+val,42.590201_-87.841028__IN_883.tif,Industrial,43.045817_-76.148379_NY_HB_515.tif,High-Rise,1
+val,42.590201_-87.841028__IN_883.tif,Industrial,33.410203_-111.882512__IN_804.tif,Industrial,0
+val,42.590201_-87.841028__IN_883.tif,Industrial,35.054456_-106.616841__IN_785.tif,Industrial,0
+val,42.590201_-87.841028__IN_883.tif,Industrial,36.161108_-94.140981__IN_656.tif,Industrial,2
+val,42.590201_-87.841028__IN_883.tif,Industrial,38.964942_-92.317077__IN_541.tif,Industrial,1
+val,42.590201_-87.841028__IN_883.tif,Industrial,38.991644_-117.470911_IN_NV_189.tif,Industrial,1
+val,42.590201_-87.841028__IN_883.tif,Industrial,39.118186_-97.698051_IN_KS_225.tif,Industrial,1
+val,42.590201_-87.841028__IN_883.tif,Industrial,40.738327_-73.930594__IN_748.tif,Industrial,2
+val,42.590201_-87.841028__IN_883.tif,Industrial,41.942343_-87.654548_IN_IL_149.tif,Industrial,1
+val,42.590201_-87.841028__IN_883.tif,Industrial,43.916854_-88.042619__IN_585.tif,Industrial,3
+val,42.590201_-87.841028__IN_883.tif,Industrial,33.929590_-118.420865_SU_CA_98.tif,Single-unit Residential,2
+val,42.590201_-87.841028__IN_883.tif,Industrial,38.921541_-77.010521_D.C._SU_870.tif,Single-unit Residential,3
+val,42.590201_-87.841028__IN_883.tif,Industrial,39.215457_-77.287622_SU_MD_229.tif,Single-unit Residential,0
+val,42.590201_-87.841028__IN_883.tif,Industrial,43.888431_-69.981852_SU_ME_268.tif,Single-unit Residential,2
+test,33.779048_-84.355979_SU_GA_170.tif,Single-unit Residential,38.549948_-90.486094__IN_493.tif,Industrial,3
+test,33.787439_-84.359784_SU_GA_180.tif,Single-unit Residential,33.478968_-112.074282_AZ_HB_682.tif,High-Rise,0
+test,33.787439_-84.359784_SU_GA_180.tif,Single-unit Residential,38.911356_-77.037384_D.C_HB_918.tif,High-Rise,0
+test,33.787439_-84.359784_SU_GA_180.tif,Single-unit Residential,38.912348_-77.045406_D.C_HB_914.tif,High-Rise,0
+test,33.787439_-84.359784_SU_GA_180.tif,Single-unit Residential,39.000606_-77.008230_MD_HB_725.tif,High-Rise,3
+test,33.787439_-84.359784_SU_GA_180.tif,Single-unit Residential,39.302036_-76.617605_MD_HB_713.tif,High-Rise,2
+test,33.787439_-84.359784_SU_GA_180.tif,Single-unit Residential,40.710997_-73.989299_NY_HB_527.tif,High-Rise,0
+test,33.787439_-84.359784_SU_GA_180.tif,Single-unit Residential,41.102330_-73.417408_CT_HB_463.tif,High-Rise,0
+test,33.787439_-84.359784_SU_GA_180.tif,Single-unit Residential,41.767648_-72.676137_CT_HB_437.tif,High-Rise,0
+test,33.787439_-84.359784_SU_GA_180.tif,Single-unit Residential,29.211979_-81.071425_IN_FL_118.tif,Industrial,1
+test,33.787439_-84.359784_SU_GA_180.tif,Single-unit Residential,33.437239_-112.066880__IN_792.tif,Industrial,1
+test,33.787439_-84.359784_SU_GA_180.tif,Single-unit Residential,33.822322_-84.457246_IN_GA_5.tif,Industrial,0
+test,33.787439_-84.359784_SU_GA_180.tif,Single-unit Residential,35.048173_-106.620478__IN_786.tif,Industrial,0
+test,33.787439_-84.359784_SU_GA_180.tif,Single-unit Residential,35.812490_-90.632584__IN_633.tif,Industrial,2
+test,33.787439_-84.359784_SU_GA_180.tif,Single-unit Residential,36.076321_-79.799104__IN_432.tif,Industrial,0
+test,33.787439_-84.359784_SU_GA_180.tif,Single-unit Residential,36.370800_-94.191552__IN_627.tif,Industrial,1
+test,33.787439_-84.359784_SU_GA_180.tif,Single-unit Residential,38.896540_-94.377153__IN_477.tif,Industrial,0
+test,33.787439_-84.359784_SU_GA_180.tif,Single-unit Residential,25.784320_-80.203766_FL_SU_884.tif,Single-unit Residential,0
+test,33.787439_-84.359784_SU_GA_180.tif,Single-unit Residential,41.943749_-87.655517_IL_SU_964.tif,Single-unit Residential,1
+test,33.787439_-84.359784_SU_GA_180.tif,Single-unit Residential,41.945539_-87.660179_IL_SU_962.tif,Single-unit Residential,0
+test,33.787439_-84.359784_SU_GA_180.tif,Single-unit Residential,33.448697_-112.077348_AZ_HB_675.tif,High-Rise,3
+test,33.787439_-84.359784_SU_GA_180.tif,Single-unit Residential,38.895502_-77.015715_D.C_HB_846.tif,High-Rise,1
+test,33.787439_-84.359784_SU_GA_180.tif,Single-unit Residential,38.901659_-77.012976_D.C_HB_835.tif,High-Rise,0
+test,33.787439_-84.359784_SU_GA_180.tif,Single-unit Residential,38.906148_-77.043821_D.C_HB_895.tif,High-Rise,0
+test,33.787439_-84.359784_SU_GA_180.tif,Single-unit Residential,38.910269_-77.038986_D.C_HB_888.tif,High-Rise,1
+test,33.787439_-84.359784_SU_GA_180.tif,Single-unit Residential,38.910944_-77.041004_D.C_HB_889.tif,High-Rise,0
+test,33.787439_-84.359784_SU_GA_180.tif,Single-unit Residential,38.912049_-77.045189_D.C_HB_915.tif,High-Rise,0
+test,33.787439_-84.359784_SU_GA_180.tif,Single-unit Residential,38.916826_-77.030167_D.C_HB_934.tif,High-Rise,1
+test,33.787439_-84.359784_SU_GA_180.tif,Single-unit Residential,38.919404_-77.030851_D.C_HB_925.tif,High-Rise,3
+test,33.787439_-84.359784_SU_GA_180.tif,Single-unit Residential,38.921232_-77.032126_D.C_HB_924.tif,High-Rise,0
+test,33.787439_-84.359784_SU_GA_180.tif,Single-unit Residential,40.711044_-73.988471_NY_HB_528.tif,High-Rise,1
+test,33.787439_-84.359784_SU_GA_180.tif,Single-unit Residential,40.712880_-73.978323_NY_HB_532.tif,High-Rise,1
+test,33.787439_-84.359784_SU_GA_180.tif,Single-unit Residential,42.277661_-83.748374_MI_HB_741.tif,High-Rise,1
+test,33.787439_-84.359784_SU_GA_180.tif,Single-unit Residential,43.039865_-87.905786_WI_HB_370.tif,High-Rise,2
+test,33.787439_-84.359784_SU_GA_180.tif,Single-unit Residential,43.045817_-76.148379_NY_HB_515.tif,High-Rise,1
+test,33.787439_-84.359784_SU_GA_180.tif,Single-unit Residential,33.410203_-111.882512__IN_804.tif,Industrial,0
+test,33.787439_-84.359784_SU_GA_180.tif,Single-unit Residential,35.054456_-106.616841__IN_785.tif,Industrial,0
+test,33.787439_-84.359784_SU_GA_180.tif,Single-unit Residential,36.161108_-94.140981__IN_656.tif,Industrial,2
+test,33.787439_-84.359784_SU_GA_180.tif,Single-unit Residential,38.964942_-92.317077__IN_541.tif,Industrial,1
+test,33.787439_-84.359784_SU_GA_180.tif,Single-unit Residential,38.991644_-117.470911_IN_NV_189.tif,Industrial,1
+test,33.787439_-84.359784_SU_GA_180.tif,Single-unit Residential,39.118186_-97.698051_IN_KS_225.tif,Industrial,1
+test,33.787439_-84.359784_SU_GA_180.tif,Single-unit Residential,40.738327_-73.930594__IN_748.tif,Industrial,2
+test,33.787439_-84.359784_SU_GA_180.tif,Single-unit Residential,41.942343_-87.654548_IN_IL_149.tif,Industrial,1
+test,33.787439_-84.359784_SU_GA_180.tif,Single-unit Residential,43.916854_-88.042619__IN_585.tif,Industrial,3
+test,33.787439_-84.359784_SU_GA_180.tif,Single-unit Residential,33.929590_-118.420865_SU_CA_98.tif,Single-unit Residential,2
+test,33.787439_-84.359784_SU_GA_180.tif,Single-unit Residential,38.921541_-77.010521_D.C._SU_870.tif,Single-unit Residential,3
+test,33.787439_-84.359784_SU_GA_180.tif,Single-unit Residential,39.215457_-77.287622_SU_MD_229.tif,Single-unit Residential,0
+test,33.787439_-84.359784_SU_GA_180.tif,Single-unit Residential,43.888431_-69.981852_SU_ME_268.tif,Single-unit Residential,2
+val,39.205863_-94.738133_SU_MO_325.tif,Single-unit Residential,35.873796_-78.839266__IN_434.tif,Industrial,3
+val,43.017069_-76.884142_SU_NY_47.tif,Single-unit Residential,33.427809_-112.091507__IN_800.tif,Industrial,3
+val,43.017069_-76.884142_SU_NY_47.tif,Single-unit Residential,35.032025_-106.658154__IN_783.tif,Industrial,3
+val,43.017069_-76.884142_SU_NY_47.tif,Single-unit Residential,38.459625_-90.757794__IN_494.tif,Industrial,3
+val,43.017069_-76.884142_SU_NY_47.tif,Single-unit Residential,39.461001_-75.721021_DE_IN_944.tif,Industrial,2
+val,43.017069_-76.884142_SU_NY_47.tif,Single-unit Residential,42.985099_-76.851509_SU_NY_398.tif,Single-unit Residential,2
+test,39.292523_-76.615092_MD_HB_714.tif,High-Rise,37.749650_-97.465390_IN_KS_231.tif,Industrial,0
+test,39.292523_-76.615092_MD_HB_714.tif,High-Rise,32.824870_-97.034774__IN_768.tif,Industrial,0
+test,39.292523_-76.615092_MD_HB_714.tif,High-Rise,32.825740_-97.033418__IN_767.tif,Industrial,0
+test,39.292523_-76.615092_MD_HB_714.tif,High-Rise,32.874926_-106.082740_IN_NM_172.tif,Industrial,0
+test,39.292523_-76.615092_MD_HB_714.tif,High-Rise,34.654389_-106.803505_IN_NM_182.tif,Industrial,0
+test,39.292523_-76.615092_MD_HB_714.tif,High-Rise,41.228271_-96.005930_IN_NE_168.tif,Industrial,0
+val,41.879111_-71.382173_RI_HB_700.tif,High-Rise,33.478968_-112.074282_AZ_HB_682.tif,High-Rise,3
+val,41.879111_-71.382173_RI_HB_700.tif,High-Rise,38.911356_-77.037384_D.C_HB_918.tif,High-Rise,3
+val,41.879111_-71.382173_RI_HB_700.tif,High-Rise,38.912348_-77.045406_D.C_HB_914.tif,High-Rise,3
+val,41.879111_-71.382173_RI_HB_700.tif,High-Rise,40.710997_-73.989299_NY_HB_527.tif,High-Rise,3
+val,41.879111_-71.382173_RI_HB_700.tif,High-Rise,40.718286_-73.980067_NY_HB_534.tif,High-Rise,3
+val,41.879111_-71.382173_RI_HB_700.tif,High-Rise,41.102330_-73.417408_CT_HB_463.tif,High-Rise,3
+val,41.879111_-71.382173_RI_HB_700.tif,High-Rise,41.767648_-72.676137_CT_HB_437.tif,High-Rise,3
+val,41.879111_-71.382173_RI_HB_700.tif,High-Rise,33.822322_-84.457246_IN_GA_5.tif,Industrial,3
+val,41.879111_-71.382173_RI_HB_700.tif,High-Rise,35.048173_-106.620478__IN_786.tif,Industrial,3
+val,41.879111_-71.382173_RI_HB_700.tif,High-Rise,35.812490_-90.632584__IN_633.tif,Industrial,3
+val,41.879111_-71.382173_RI_HB_700.tif,High-Rise,36.076321_-79.799104__IN_432.tif,Industrial,3
+val,41.879111_-71.382173_RI_HB_700.tif,High-Rise,36.370800_-94.191552__IN_627.tif,Industrial,2
+val,41.879111_-71.382173_RI_HB_700.tif,High-Rise,38.896540_-94.377153__IN_477.tif,Industrial,3
+val,41.879111_-71.382173_RI_HB_700.tif,High-Rise,25.784320_-80.203766_FL_SU_884.tif,Single-unit Residential,3
+val,41.879111_-71.382173_RI_HB_700.tif,High-Rise,41.945539_-87.660179_IL_SU_962.tif,Single-unit Residential,3
+val,41.879111_-71.382173_RI_HB_700.tif,High-Rise,38.901659_-77.012976_D.C_HB_835.tif,High-Rise,3
+val,41.879111_-71.382173_RI_HB_700.tif,High-Rise,38.906148_-77.043821_D.C_HB_895.tif,High-Rise,3
+val,41.879111_-71.382173_RI_HB_700.tif,High-Rise,38.910944_-77.041004_D.C_HB_889.tif,High-Rise,3
+val,41.879111_-71.382173_RI_HB_700.tif,High-Rise,38.912049_-77.045189_D.C_HB_915.tif,High-Rise,3
+val,41.879111_-71.382173_RI_HB_700.tif,High-Rise,38.921232_-77.032126_D.C_HB_924.tif,High-Rise,3
+val,41.879111_-71.382173_RI_HB_700.tif,High-Rise,40.711044_-73.988471_NY_HB_528.tif,High-Rise,2
+val,41.879111_-71.382173_RI_HB_700.tif,High-Rise,41.887786_-87.622772_IL_HB_800.tif,High-Rise,3
+val,41.879111_-71.382173_RI_HB_700.tif,High-Rise,42.277661_-83.748374_MI_HB_741.tif,High-Rise,2
+val,41.879111_-71.382173_RI_HB_700.tif,High-Rise,33.410203_-111.882512__IN_804.tif,Industrial,3
+val,41.879111_-71.382173_RI_HB_700.tif,High-Rise,35.054456_-106.616841__IN_785.tif,Industrial,3
+val,41.879111_-71.382173_RI_HB_700.tif,High-Rise,40.738327_-73.930594__IN_748.tif,Industrial,3
+val,41.879111_-71.382173_RI_HB_700.tif,High-Rise,42.015151_-111.806723_IN_ID_147.tif,Industrial,3
+val,41.879111_-71.382173_RI_HB_700.tif,High-Rise,39.215457_-77.287622_SU_MD_229.tif,Single-unit Residential,3
+val,43.090967_-89.530052_WI_HB_382.tif,High-Rise,38.459625_-90.757794__IN_494.tif,Industrial,3
+val,32.976113_-96.842097_IN_TX_322.tif,Industrial,38.549948_-90.486094__IN_493.tif,Industrial,3
+val,32.976113_-96.842097_IN_TX_322.tif,Industrial,35.430362_-79.128111_IN_NC_398.tif,Industrial,3
+test,33.778314_-84.365285_IN_GA_8.tif,Industrial,38.440385_-91.003080__IN_483.tif,Industrial,3
+test,33.778314_-84.365285_IN_GA_8.tif,Industrial,41.887277_-87.624184_IL_HB_798.tif,High-Rise,3
+test,33.778314_-84.365285_IN_GA_8.tif,Industrial,33.350583_-111.833841__IN_809.tif,Industrial,3
+test,33.778314_-84.365285_IN_GA_8.tif,Industrial,35.114860_-80.947954_IN_NC_394.tif,Industrial,3
+test,33.778314_-84.365285_IN_GA_8.tif,Industrial,25.771927_-80.207362_FL_SU_886.tif,Single-unit Residential,2
+test,33.780173_-84.364321_IN_GA_76.tif,Industrial,42.735179_-84.549953_MI_HB_746.tif,High-Rise,2
+test,33.780173_-84.364321_IN_GA_76.tif,Industrial,35.032025_-106.658154__IN_783.tif,Industrial,3
+test,33.780173_-84.364321_IN_GA_76.tif,Industrial,38.459625_-90.757794__IN_494.tif,Industrial,3
+test,33.780173_-84.364321_IN_GA_76.tif,Industrial,41.294969_-73.080012__IN_717.tif,Industrial,3
+test,33.780173_-84.364321_IN_GA_76.tif,Industrial,37.668320_-118.069188_NV_SU_1078.tif,Single-unit Residential,3
+test,33.780173_-84.364321_IN_GA_76.tif,Industrial,33.358012_-111.859953__IN_807.tif,Industrial,3
+val,34.757885_-92.246507__IN_671.tif,Industrial,42.735179_-84.549953_MI_HB_746.tif,High-Rise,2
+val,34.757885_-92.246507__IN_671.tif,Industrial,35.032025_-106.658154__IN_783.tif,Industrial,3
+val,34.757885_-92.246507__IN_671.tif,Industrial,38.459625_-90.757794__IN_494.tif,Industrial,3
+val,34.757885_-92.246507__IN_671.tif,Industrial,41.294969_-73.080012__IN_717.tif,Industrial,3
+val,34.757885_-92.246507__IN_671.tif,Industrial,37.668320_-118.069188_NV_SU_1078.tif,Single-unit Residential,3
+val,34.757885_-92.246507__IN_671.tif,Industrial,33.358012_-111.859953__IN_807.tif,Industrial,3
+test,39.784984_-86.102934__IN_960.tif,Industrial,29.227326_-81.051949_IN_FL_120.tif,Industrial,3
+test,39.784984_-86.102934__IN_960.tif,Industrial,35.169721_-80.876833__IN_445.tif,Industrial,2
+test,39.784984_-86.102934__IN_960.tif,Industrial,19.637432_-155.038859_HI_SU_804.tif,Single-unit Residential,2
+test,39.784984_-86.102934__IN_960.tif,Industrial,25.881628_-80.191835_FL_SU_890.tif,Single-unit Residential,1
+test,39.784984_-86.102934__IN_960.tif,Industrial,38.990446_-117.471113_NV_SU_1067.tif,Single-unit Residential,2
+test,39.784984_-86.102934__IN_960.tif,Industrial,25.876013_-80.177749_FL_SU_912.tif,Single-unit Residential,3
+test,40.845128_-74.034150_IN_NJ_347.tif,Industrial,33.358012_-111.859953__IN_807.tif,Industrial,3
+val,41.771693_-89.754666_IN_IL_162.tif,Industrial,37.749650_-97.465390_IN_KS_231.tif,Industrial,0
+val,41.771693_-89.754666_IN_IL_162.tif,Industrial,32.824870_-97.034774__IN_768.tif,Industrial,0
+val,41.771693_-89.754666_IN_IL_162.tif,Industrial,32.825740_-97.033418__IN_767.tif,Industrial,0
+val,41.771693_-89.754666_IN_IL_162.tif,Industrial,32.874926_-106.082740_IN_NM_172.tif,Industrial,0
+val,41.771693_-89.754666_IN_IL_162.tif,Industrial,34.654389_-106.803505_IN_NM_182.tif,Industrial,0
+val,41.771693_-89.754666_IN_IL_162.tif,Industrial,41.228271_-96.005930_IN_NE_168.tif,Industrial,0
+test,33.780173_-84.355296_SU_GA_174.tif,Single-unit Residential,33.427809_-112.091507__IN_800.tif,Industrial,3
+test,33.780173_-84.355296_SU_GA_174.tif,Single-unit Residential,43.092819_-77.646268__IN_734.tif,Industrial,3
+test,33.780173_-84.355296_SU_GA_174.tif,Single-unit Residential,33.809414_-84.450957_SU_GA_158.tif,Single-unit Residential,2
+test,33.780386_-84.373622_SU_GA_137.tif,Single-unit Residential,43.312100_-88.838680__IN_575.tif,Industrial,3

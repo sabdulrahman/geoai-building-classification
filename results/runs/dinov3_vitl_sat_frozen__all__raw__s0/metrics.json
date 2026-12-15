@@ -1,0 +1,65 @@
+{
+  "run_id": "dinov3_vitl_sat_frozen__all__raw__s0",
+  "model": "dinov3_vitl_sat_frozen",
+  "model_label": "DINOv3 ViT-L/16 (SAT-493M, frozen)",
+  "weights": "facebook/dinov3-vitl16-pretrain-sat493m",
+  "recipe": "all",
+  "pipeline": "raw",
+  "seed": 0,
+  "img_size": 224,
+  "n_train": 6084,
+  "n_val": 760,
+  "n_test": 760,
+  "best_epoch": 18,
+  "epochs_run": 24,
+  "train_time_min": 294.78,
+  "best_val_acc": 0.6144736842105263,
+  "train_clean_acc": 0.6795,
+  "gap_train_val": 0.06502631578947371,
+  "test_acc": 0.6513157894736842,
+  "test_macro_f1": 0.6621644592692219,
+  "per_class": {
+    "Commercial": {
+      "precision": 0.5833333333333334,
+      "recall": 0.525,
+      "f1": 0.5526315789473685,
+      "support": 160
+    },
+    "High": {
+      "precision": 0.7525773195876289,
+      "recall": 0.7373737373737373,
+      "f1": 0.7448979591836735,
+      "support": 99
+    },
+    "Hospital": {
+      "precision": 0.6451612903225806,
+      "recall": 0.7142857142857143,
+      "f1": 0.6779661016949152,
+      "support": 84
+    },
+    "Industrial": {
+      "precision": 0.75,
+      "recall": 0.8181818181818182,
+      "f1": 0.782608695652174,
+      "support": 99
+    },
+    "Multi": {
+      "precision": 0.6,
+      "recall": 0.5813953488372093,
+      "f1": 0.5905511811023622,
+      "support": 129
+    },
+    "Schools": {
+      "precision": 0.6363636363636364,
+      "recall": 0.49557522123893805,
+      "f1": 0.5572139303482587,
+      "support": 113
+    },
+    "Single": {
+      "precision": 0.6285714285714286,
+      "recall": 0.868421052631579,
+      "f1": 0.7292817679558011,
+      "support": 76
+    }
+  }
+}

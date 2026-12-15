@@ -1,0 +1,32 @@
+run_id,model,model_label,weights,recipe,pipeline,seed,img_size,n_train,n_val,n_test,best_epoch,best_val_acc,train_clean_acc,test_acc,test_macro_f1
+densenet201__all__deeplabv3plus_osm-seg_tta_ws__s0,densenet201,DenseNet-201,densenet201.tv_in1k,all,deeplabv3plus_osm-seg_tta_ws,0,224,6084,760,760,20,0.6263157894736842,0.964,0.6460526315789473,0.6617836731453747
+densenet201__all__deeplabv3plus_osm-seg_tta_ws__s1,densenet201,DenseNet-201,densenet201.tv_in1k,all,deeplabv3plus_osm-seg_tta_ws,1,224,6084,760,760,13,0.6197368421052631,0.9055,0.6552631578947369,0.665682105915714
+densenet201__all__deeplabv3plus_osm-seg_tta_ws__s2,densenet201,DenseNet-201,densenet201.tv_in1k,all,deeplabv3plus_osm-seg_tta_ws,2,224,6084,760,760,9,0.625,0.83,0.6473684210526316,0.6635048141935374
+densenet201__all__raw__s0,densenet201,DenseNet-201,densenet201.tv_in1k,all,raw,0,224,6084,760,760,11,0.6605263157894737,0.897,0.7039473684210527,0.7154165441433504
+densenet201__all__raw__s1,densenet201,DenseNet-201,densenet201.tv_in1k,all,raw,1,224,6084,760,760,15,0.6736842105263158,0.9495,0.7105263157894737,0.7274310334505529
+densenet201__all__raw__s2,densenet201,DenseNet-201,densenet201.tv_in1k,all,raw,2,224,6084,760,760,9,0.6618421052631579,0.8525,0.6881578947368421,0.7004023626609828
+densenet201__all__refinenet_inria-seg__s0,densenet201,DenseNet-201,densenet201.tv_in1k,all,refinenet_inria-seg,0,224,6084,760,760,12,0.5605263157894737,0.8475,0.5907894736842105,0.6030485279794192
+densenet201__all__refinenet_inria-seg__s1,densenet201,DenseNet-201,densenet201.tv_in1k,all,refinenet_inria-seg,1,224,6084,760,760,9,0.5421052631578948,0.771,0.5868421052631579,0.6003524021974044
+densenet201__all__refinenet_inria-seg__s2,densenet201,DenseNet-201,densenet201.tv_in1k,all,refinenet_inria-seg,2,224,6084,760,760,23,0.5565789473684211,0.945,0.5618421052631579,0.5755607364847835
+densenet201__all__refinenet_inria-seg_tta__s0,densenet201,DenseNet-201,densenet201.tv_in1k,all,refinenet_inria-seg_tta,0,224,6084,760,760,13,0.5328947368421053,0.8515,0.5565789473684211,0.5720394904330777
+densenet201__all__refinenet_inria-seg_tta__s1,densenet201,DenseNet-201,densenet201.tv_in1k,all,refinenet_inria-seg_tta,1,224,6084,760,760,11,0.5473684210526316,0.8045,0.5723684210526315,0.5804010673835359
+densenet201__all__refinenet_inria-seg_tta__s2,densenet201,DenseNet-201,densenet201.tv_in1k,all,refinenet_inria-seg_tta,2,224,6084,760,760,9,0.5473684210526316,0.7925,0.5855263157894737,0.6048564215363069
+densenet201__all__refinenet_inria-seg_tta_ws__s0,densenet201,DenseNet-201,densenet201.tv_in1k,all,refinenet_inria-seg_tta_ws,0,224,6084,760,760,22,0.5605263157894737,0.948,0.5828947368421052,0.5930637664355981
+densenet201__all__refinenet_inria-seg_tta_ws__s1,densenet201,DenseNet-201,densenet201.tv_in1k,all,refinenet_inria-seg_tta_ws,1,224,6084,760,760,16,0.5513157894736842,0.903,0.5815789473684211,0.5892327595992611
+densenet201__all__refinenet_inria-seg_tta_ws__s2,densenet201,DenseNet-201,densenet201.tv_in1k,all,refinenet_inria-seg_tta_ws,2,224,6084,760,760,9,0.5473684210526316,0.805,0.5947368421052631,0.6111360904134074
+densenet201__all__refinenet_osm-seg_tta_ws__s0,densenet201,DenseNet-201,densenet201.tv_in1k,all,refinenet_osm-seg_tta_ws,0,224,6084,760,760,10,0.6197368421052631,0.8465,0.6578947368421053,0.6699094178284778
+densenet201__all__refinenet_osm-seg_tta_ws__s1,densenet201,DenseNet-201,densenet201.tv_in1k,all,refinenet_osm-seg_tta_ws,1,224,6084,760,760,13,0.6276315789473684,0.8995,0.6578947368421053,0.669934746275979
+densenet201__all__refinenet_osm-seg_tta_ws__s2,densenet201,DenseNet-201,densenet201.tv_in1k,all,refinenet_osm-seg_tta_ws,2,224,6084,760,760,8,0.6105263157894737,0.8165,0.6368421052631579,0.6500304426279441
+densenet201__all__unet_osm-seg_tta_ws__s0,densenet201,DenseNet-201,densenet201.tv_in1k,all,unet_osm-seg_tta_ws,0,224,6084,760,760,11,0.625,0.8775,0.6421052631578947,0.6534511007100406
+densenet201__all__unet_osm-seg_tta_ws__s1,densenet201,DenseNet-201,densenet201.tv_in1k,all,unet_osm-seg_tta_ws,1,224,6084,760,760,17,0.6526315789473685,0.954,0.6763157894736842,0.6920598878901025
+densenet201__all__unet_osm-seg_tta_ws__s2,densenet201,DenseNet-201,densenet201.tv_in1k,all,unet_osm-seg_tta_ws,2,224,6084,760,760,7,0.625,0.806,0.6447368421052632,0.6549720897654305
+densenet201__base__raw__s0,densenet201,DenseNet-201,densenet201.tv_in1k,base,raw,0,224,6084,760,760,10,0.6460526315789473,0.92,0.6776315789473685,0.6922489296448943
+densenet201__base__raw__s1,densenet201,DenseNet-201,densenet201.tv_in1k,base,raw,1,224,6084,760,760,12,0.6578947368421053,0.9405,0.6947368421052632,0.7076296488902137
+densenet201__base__raw__s2,densenet201,DenseNet-201,densenet201.tv_in1k,base,raw,2,224,6084,760,760,15,0.6605263157894737,0.971,0.6934210526315789,0.7092264278741282
+dinov3_vitl_sat_frozen__all__raw__s0,dinov3_vitl_sat_frozen,"DINOv3 ViT-L/16 (SAT-493M, frozen)",facebook/dinov3-vitl16-pretrain-sat493m,all,raw,0,224,6084,760,760,18,0.6144736842105263,0.6795,0.6513157894736842,0.6621644592692219
+swin_tiny__all__raw__s0,swin_tiny,Swin-T,swin_tiny_patch4_window7_224.ms_in22k_ft_in1k,all,raw,0,224,6084,760,760,16,0.6934210526315789,0.948,0.7302631578947368,0.7452511940200284
+swin_tiny__all__raw__s1,swin_tiny,Swin-T,swin_tiny_patch4_window7_224.ms_in22k_ft_in1k,all,raw,1,224,6084,760,760,16,0.7013157894736842,0.9485,0.7381578947368421,0.7482724275248008
+swin_tiny__all__raw__s2,swin_tiny,Swin-T,swin_tiny_patch4_window7_224.ms_in22k_ft_in1k,all,raw,2,224,6084,760,760,17,0.6855263157894737,0.9555,0.7368421052631579,0.7510534176730967
+vit_base_in21k__all__raw__s0,vit_base_in21k,ViT-B/16 (IN-21k),vit_base_patch16_224.augreg_in21k,all,raw,0,224,6084,760,760,15,0.6960526315789474,0.977,0.7223684210526315,0.7331316478602254
+vit_base_in21k__all__raw__s1,vit_base_in21k,ViT-B/16 (IN-21k),vit_base_patch16_224.augreg_in21k,all,raw,1,224,6084,760,760,4,0.6776315789473685,0.792,0.7394736842105263,0.7491798559293683
+vit_base_in21k__all__raw__s2,vit_base_in21k,ViT-B/16 (IN-21k),vit_base_patch16_224.augreg_in21k,all,raw,2,224,6084,760,760,10,0.6986842105263158,0.9435,0.7157894736842105,0.7290806519604771

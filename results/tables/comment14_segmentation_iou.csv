@@ -1,0 +1,9 @@
+Segmenter,TTA,IoU,Dice,Precision,Recall,mean_image_IoU,n_images,target_building_IoU,n_target
+"RefineNet, Inria-pretrained (original, zero-shot)",False,0.4434,0.6144,0.6292,0.6003,0.4189,445,0.1585,445
+"RefineNet, Inria-pretrained (original, zero-shot)",True,0.4458,0.6167,0.6282,0.6056,0.4219,445,0.1585,445
+U-Net (trained on osm masks),False,0.5049,0.671,0.6497,0.6938,0.4815,445,0.1943,445
+U-Net (trained on osm masks),True,0.5109,0.6762,0.6532,0.7009,0.4887,445,0.1943,445
+DeepLabV3+ (trained on osm masks),False,0.5006,0.6672,0.6087,0.7381,0.4788,445,0.1708,445
+DeepLabV3+ (trained on osm masks),True,0.5012,0.6678,0.6096,0.7383,0.4796,445,0.1708,445
+RefineNet (trained on osm masks),False,0.4976,0.6645,0.5849,0.7691,0.477,445,0.13,445
+RefineNet (trained on osm masks),True,0.4984,0.6652,0.585,0.7708,0.4782,445,0.13,445

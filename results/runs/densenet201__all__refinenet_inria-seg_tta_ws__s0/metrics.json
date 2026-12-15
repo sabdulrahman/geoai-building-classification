@@ -1,0 +1,65 @@
+{
+  "run_id": "densenet201__all__refinenet_inria-seg_tta_ws__s0",
+  "model": "densenet201",
+  "model_label": "DenseNet-201",
+  "weights": "densenet201.tv_in1k",
+  "recipe": "all",
+  "pipeline": "refinenet_inria-seg_tta_ws",
+  "seed": 0,
+  "img_size": 224,
+  "n_train": 6084,
+  "n_val": 760,
+  "n_test": 760,
+  "best_epoch": 22,
+  "epochs_run": 25,
+  "train_time_min": 83.78,
+  "best_val_acc": 0.5605263157894737,
+  "train_clean_acc": 0.948,
+  "gap_train_val": 0.3874736842105263,
+  "test_acc": 0.5828947368421052,
+  "test_macro_f1": 0.5930637664355981,
+  "per_class": {
+    "Commercial": {
+      "precision": 0.6153846153846154,
+      "recall": 0.4,
+      "f1": 0.48484848484848486,
+      "support": 160
+    },
+    "High": {
+      "precision": 0.5689655172413793,
+      "recall": 0.6666666666666666,
+      "f1": 0.6139534883720931,
+      "support": 99
+    },
+    "Hospital": {
+      "precision": 0.7530864197530864,
+      "recall": 0.7261904761904762,
+      "f1": 0.7393939393939394,
+      "support": 84
+    },
+    "Industrial": {
+      "precision": 0.5590551181102362,
+      "recall": 0.7171717171717171,
+      "f1": 0.6283185840707964,
+      "support": 99
+    },
+    "Multi": {
+      "precision": 0.5378151260504201,
+      "recall": 0.49612403100775193,
+      "f1": 0.5161290322580645,
+      "support": 129
+    },
+    "Schools": {
+      "precision": 0.5729166666666666,
+      "recall": 0.48672566371681414,
+      "f1": 0.5263157894736842,
+      "support": 113
+    },
+    "Single": {
+      "precision": 0.5299145299145299,
+      "recall": 0.8157894736842105,
+      "f1": 0.6424870466321243,
+      "support": 76
+    }
+  }
+}

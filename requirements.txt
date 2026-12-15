@@ -1,0 +1,20 @@
+# Direct dependencies. Install the CUDA build of torch/torchvision for your GPU first (see pytorch.org).
+# Exact versions used for the paper: requirements-lock.txt
+torch>=2.4
+torchvision
+timm>=1.0.15
+transformers>=4.56
+huggingface_hub
+segmentation-models-pytorch>=0.3
+numpy
+pandas
+scipy
+scikit-learn
+scikit-image
+pillow
+matplotlib
+tabulate
+tqdm
+requests
+reverse_geocoder
+jupyter

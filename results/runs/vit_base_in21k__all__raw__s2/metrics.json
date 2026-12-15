@@ -1,0 +1,65 @@
+{
+  "run_id": "vit_base_in21k__all__raw__s2",
+  "model": "vit_base_in21k",
+  "model_label": "ViT-B/16 (IN-21k)",
+  "weights": "vit_base_patch16_224.augreg_in21k",
+  "recipe": "all",
+  "pipeline": "raw",
+  "seed": 2,
+  "img_size": 224,
+  "n_train": 6084,
+  "n_val": 760,
+  "n_test": 760,
+  "best_epoch": 10,
+  "epochs_run": 16,
+  "train_time_min": 126.52,
+  "best_val_acc": 0.6986842105263158,
+  "train_clean_acc": 0.9435,
+  "gap_train_val": 0.2448157894736842,
+  "test_acc": 0.7157894736842105,
+  "test_macro_f1": 0.7290806519604771,
+  "per_class": {
+    "Commercial": {
+      "precision": 0.6408450704225352,
+      "recall": 0.56875,
+      "f1": 0.6026490066225165,
+      "support": 160
+    },
+    "High": {
+      "precision": 0.81,
+      "recall": 0.8181818181818182,
+      "f1": 0.8140703517587939,
+      "support": 99
+    },
+    "Hospital": {
+      "precision": 0.7831325301204819,
+      "recall": 0.7738095238095238,
+      "f1": 0.7784431137724551,
+      "support": 84
+    },
+    "Industrial": {
+      "precision": 0.7589285714285714,
+      "recall": 0.8585858585858586,
+      "f1": 0.8056872037914692,
+      "support": 99
+    },
+    "Multi": {
+      "precision": 0.7272727272727273,
+      "recall": 0.5581395348837209,
+      "f1": 0.631578947368421,
+      "support": 129
+    },
+    "Schools": {
+      "precision": 0.6446280991735537,
+      "recall": 0.6902654867256637,
+      "f1": 0.6666666666666666,
+      "support": 113
+    },
+    "Single": {
+      "precision": 0.6990291262135923,
+      "recall": 0.9473684210526315,
+      "f1": 0.8044692737430168,
+      "support": 76
+    }
+  }
+}
